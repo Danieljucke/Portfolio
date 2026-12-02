@@ -120,12 +120,12 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   <details><summary><h3>MeloShelf</h3><span>Python, FastAPI, SQLite, Chromaprint</span></summary>
     <div class="b"><p>A local-first Windows music organizer that identifies tracks, improves metadata, and organizes audio libraries with safety checks and recovery.</p>
     <ul><li>Windows, local processing</li><li>Review, verification, crash recovery</li><li><a href="https://github.com/Danieljucke/MeloShelf" rel="noopener">View source on GitHub</a></li></ul></div></details>
+  <details><summary><h3>Clustriva</h3><span>Python · Local-first · Windows v0.6.0</span></summary>
+    <div class="b"><p>A local-first desktop file organizer for sorting folders, finding duplicate and similar files, and reviewing changes before anything moves. Set-aside copies, undo, and recovery safeguards help protect your files.</p>
+    <ul><li>Windows 10/11: installer and portable v0.6.0 release</li><li>macOS and Linux: available from source with limited testing</li><li><a href="https://github.com/Danieljucke/Clustriva" rel="noopener">View source on GitHub</a></li><li><a href="https://github.com/Danieljucke/Clustriva/releases/tag/v0.6.0" rel="noopener">Download v0.6.0</a></li></ul></div></details>
   <details><summary><h3>Dream-Teller</h3><span>Flutter · Storytelling · In development</span></summary>
     <div class="b"><p>An experimental storytelling application. The project is still being developed, and its production features have not yet been independently verified.</p>
     <ul><li>Status: In development</li><li>Focus: Interactive stories and mobile experiences</li><li>Public demo: Not yet available</li></ul></div></details>
-  <details><summary><h3>Clustriva</h3><span>Coming soon</span></summary>
-    <div class="b"><p>A future software project by Mélo Technology. Details, supported platforms, and release dates will be announced when they are ready.</p>
-    <ul><li>Status: Coming soon</li><li>No launch date announced</li></ul></div></details>
   <details><summary><h3>Media Duplicate Finder</h3><span>Python, Tkinter, OpenCV</span></summary>
     <div class="b"><p>A desktop tool for finding visually similar images and videos, with a review step before deletion.</p>
     <ul><li>Perceptual hashing</li><li>Review before deletion</li><li><a href="https://github.com/Danieljucke/Media-filter" rel="noopener">View source on GitHub</a></li></ul></div></details>
@@ -213,8 +213,8 @@ var PROJECTS={
   'netshare-player':{status:'Android published; iOS planned',stack:'Flutter, Dart, streaming, local networking',url:'player.html'},
   'fullstack':{status:'Engineering practice',stack:'React, Vue.js, Node.js, Express, FastAPI, C#, .NET',url:'fullstack.html'},
   'meloshelf':{status:'Windows release',stack:'Python, FastAPI, SQLite, Chromaprint',url:'https://github.com/Danieljucke/MeloShelf'},
+  'clustriva':{status:'Windows v0.6.0 available; macOS/Linux from source (limited testing)',stack:'Python, local-first file operations, local web UI, optional Pillow / FFmpeg / Chromaprint',url:'https://github.com/Danieljucke/Clustriva'},
   'dream-teller':{status:'In development',stack:'Flutter, interactive storytelling',url:null},
-  'clustriva':{status:'Coming soon',stack:'Details not yet announced',url:null},
   'media-filter':{status:'Public repository',stack:'Python, Tkinter, OpenCV',url:'https://github.com/Danieljucke/Media-filter'},
   'deezer-to-spotify':{status:'Public repository',stack:'Python, Spotipy, OAuth',url:'https://github.com/Danieljucke/DeezerToSpotify'},
   'spotifilter':{status:'Public repository',stack:'Python, Spotify Web API',url:'https://github.com/Danieljucke/SpotiFilter'}
@@ -241,7 +241,7 @@ C.stack=function(a){var k=(a[0]||'all').toLowerCase();if(!Object.prototype.hasOw
 C.ls=function(a){say((a[0]==='-a'?'.  ..  .tunnel.conf  ':'')+projectNames().map(function(x){return x+'/'}).join('  '))};
 C.pwd=function(){say('/home/lio/portfolio')};
 C.cat=function(a){if(a[0]==='.tunnel.conf'){['# Illustrative configuration only','mode = simulated','transports = desktop + mobile','secrets = never displayed'].forEach(function(x){say(x)})}else{say('No such demo file. Try: cat .tunnel.conf')}};
-C.status=function(){say('Portfolio: online demo | Terminal: sandboxed in browser | Network requests: none','ok');say('Dream-Teller: in development | Clustriva: coming soon')};
+C.status=function(){say('Portfolio: online demo | Terminal: sandboxed in browser | Network requests: none','ok');say('Clustriva: Windows v0.6.0 available | Dream-Teller: in development')};
 C.date=function(){say(new Date().toLocaleString('en-GB'))};
 C.links=function(){say('Personal GitHub: '+LINKS.personal);say('Mélo GitHub: '+LINKS.melo);say('LinkedIn: '+LINKS.linkedin);say('NetShare: '+LINKS.netshare);say('Mélo Technology on X: '+LINKS.twitter)};
 C.github=function(a){var k=(a[0]||'personal').toLowerCase();if(k==='melo'){say(LINKS.melo,'ok')}else if(k==='personal'){say(LINKS.personal,'ok')}else{say('Try: github personal or github melo')}};
