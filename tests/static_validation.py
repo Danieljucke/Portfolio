@@ -41,7 +41,9 @@ for page in PAGES:
 
 home = PAGES[0].read_text(encoding="utf-8")
 required = [
-    "Dream-Teller", "In development", "Clustriva", "Coming soon",
+    "Dream-Teller", "In development", "Clustriva", "Windows v0.6.0 available",
+    "https://github.com/Danieljucke/Clustriva",
+    "https://github.com/Danieljucke/Clustriva/releases/tag/v0.6.0",
     "https://github.com/Melo-Technology", "https://x.com/MeloTechnology_",
     "Google Play", "Huawei AppGallery", "iOS support planned",
 ]
